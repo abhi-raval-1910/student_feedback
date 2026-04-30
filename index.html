@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Feedback</h1>
+
+        <p>Your feedback helps us improve the quality of education.</p>
+
+        <form action="submit.php" method="POST">
+
+            <label>Student Name</label>
+            <input type="text" name="student_name" required>
+
+            <label>Enrollment Number</label>
+            <input type="text" name="enrollment" pattern="[0-9]{12}" maxlength="12"
+                title="Enter 12 digit enrollment number" required>
+
+            <label>Email</label>
+            <input type="email" name="email" required>
+
+            <label>Subject</label>
+            <select name="subject" required>
+                <option value="">Select Subject</option>
+                <option>Computer Network</option>
+                <option>Web Technology</option>
+                <option>Embedded system</option>
+                <option>Antenna & wave propagation</option>
+                <option>Fiber Optic communication</option>
+            </select>
+
+            <label>Faculty Name</label>
+            <input type="text" name="faculty_name" required>
+
+            <label>Class Type</label>
+
+            <div class="radio-group">
+                <input type="radio" name="class_type" value="Theory" required> Theory
+                <input type="radio" name="class_type" value="Lab"> Lab
+            </div>
+
+            <label>Rating (5=Excellent, 1=Poor)</label>
+
+            <select name="rating" required>
+                <option value="">Select Rating</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+
+            <label>Feedback</label>
+
+            <textarea name="feedback" rows="6" required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
